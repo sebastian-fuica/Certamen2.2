@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certamen2</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Calculadora de Presupuesto Marketing</h1>
+            <h2>PixelLab</h2>
+            
+            <form id="formulario">
+                <div class="form-group">
+                    <label for="nombreCliente">Nombre del Cliente:</label>
+                    <input type="text" id="nombreCliente" placeholder="Ingrese el nombre del cliente">
+                </div>
+
+                <div class="form-group">
+                    <label for="presupuestoTotal">Presupuesto Mensual Total (CLP):</label>
+                    <input type="number" id="presupuestoTotal" placeholder="Ej: 1500000">
+                </div>
+
+                <h3>Distribución por Canales</h3>
+
+                <div class="canal-row">
+                    <div class="canal-field">
+                        <label>Canal 1:</label>
+                        <input type="text" id="nombreCanal1" value="Google Ads">
+                    </div>
+                    <div class="canal-field-small">
+                        <label>% Presupuesto:</label>
+                        <input type="number" id="porcentajeCanal1" placeholder="%" value="35">
+                    </div>
+                    <div class="canal-field-small">
+                        <label>CPC (CLP):</label>
+                        <input type="number" id="cpcCanal1" placeholder="CPC" value="350">
+                    </div>
+                </div>
+
+                <div class="canal-row">
+                    <div class="canal-field">
+                        <label>Canal 2:</label>
+                        <input type="text" id="nombreCanal2" value="Facebook Ads">
+                    </div>
+                    <div class="canal-field-small">
+                        <label>% Presupuesto:</label>
+                        <input type="number" id="porcentajeCanal2" placeholder="%" value="20">
+                    </div>
+                    <div class="canal-field-small">
+                        <label>CPC (CLP):</label>
+                        <input type="number" id="cpcCanal2" placeholder="CPC" value="180">
+                    </div>
+                </div>
+
+                <div class="canal-row">
+                    <div class="canal-field">
+                        <label>Canal 3:</label>
+                        <input type="text" id="nombreCanal3" value="Instagram Ads">
+                    </div>
+                    <div class="canal-field-small">
+                        <label>% Presupuesto:</label>
+                        <input type="number" id="porcentajeCanal3" placeholder="%" value="20">
+                    </div>
+                    <div class="canal-field-small">
+                        <label>CPC (CLP):</label>
+                        <input type="number" id="cpcCanal3" placeholder="CPC" value="200">
+                    </div>
+                </div>
+
+                <div class="canal-row">
+                    <div class="canal-field">
+                        <label>Canal 4:</label>
+                        <input type="text" id="nombreCanal4" value="TikTok Ads">
+                    </div>
+                    <div class="canal-field-small">
+                        <label>% Presupuesto:</label>
+                        <input type="number" id="porcentajeCanal4" placeholder="%" value="15">
+                    </div>
+                    <div class="canal-field-small">
+                        <label>CPC (CLP):</label>
+                        <input type="number" id="cpcCanal4" placeholder="CPC" value="150">
+                    </div>
+                </div>
+
+                <div class="canal-row">
+                    <div class="canal-field">
+                        <label>Canal 5:</label>
+                        <input type="text" id="nombreCanal5" value="Email Marketing">
+                    </div>
+                    <div class="canal-field-small">
+                        <label>% Presupuesto:</label>
+                        <input type="number" id="porcentajeCanal5" placeholder="%" value="10">
+                    </div>
+                    <div class="canal-field-small">
+                        <label>CPC (CLP):</label>
+                        <input type="number" id="cpcCanal5" placeholder="CPC" value="50">
+                    </div>
+                </div>
+
+                <button type="button" id="btnCalcular">Calcular Distribución</button>
+
+                <div id="mensajeError" class="mensaje-error"></div>
+
+                <div id="resultados" class="resultados"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
